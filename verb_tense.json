@@ -1,0 +1,127 @@
+[
+  {
+    "id": "vt_tense",
+    "title": "Tense (काल)",
+    "classes": [
+      {
+        "id": "tense_c1",
+        "title": "Class 1: Present, Past & Future Golden Rules",
+        "pdfUrl": "pdfs/verb_tense/tense_c1.pdf",
+        "timeMinutes": 5,
+        "questions": [
+          {
+            "q": "It is high time you ___ preparing seriously for the exam.",
+            "options": [
+              "start",
+              "started",
+              "have started",
+              "will start"
+            ],
+            "ans": 1,
+            "exp": "'It is time / It is high time' ke baad subject aane par hamesha Past Indefinite (V2) use hota hai."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vt_sva",
+    "title": "Subject-Verb Agreement",
+    "classes": [
+      {
+        "id": "sva_c1",
+        "title": "Class 1: Neither-Nor, Either-Or & Collective Nouns",
+        "pdfUrl": "pdfs/verb_tense/sva_c1.pdf",
+        "timeMinutes": 5,
+        "questions": [
+          {
+            "q": "Neither the teacher nor the students ___ present in the class.",
+            "options": [
+              "was",
+              "is",
+              "were",
+              "has been"
+            ],
+            "ans": 2,
+            "exp": "'Neither...nor' me verb nearest subject ('students' - plural) ke according aati hai, isliye 'were' sahi hai."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vt_verbs",
+    "title": "Verbs (Finite, Non-Finite & Modals)",
+    "classes": [
+      {
+        "id": "verbs_c1",
+        "title": "Class 1: Gerund, Infinitive & Participle",
+        "pdfUrl": "pdfs/verb_tense/verbs_c1.pdf",
+        "timeMinutes": 5,
+        "questions": [
+          {
+            "q": "I look forward to ___ you soon.",
+            "options": [
+              "meet",
+              "meeting",
+              "met",
+              "have met"
+            ],
+            "ans": 1,
+            "exp": "'Look forward to', 'accustomed to', 'with a view to' ke baad hamesha Gerund (V1 + ing) lagta hai."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vt_conditionals",
+    "title": "Conditional Sentences",
+    "classes": [
+      {
+        "id": "cond_c1",
+        "title": "Class 1: Zero, First, Second & Third Conditionals",
+        "pdfUrl": "pdfs/verb_tense/conditionals_c1.pdf",
+        "timeMinutes": 5,
+        "questions": [
+          {
+            "q": "If I ___ a bird, I would fly in the sky.",
+            "options": [
+              "am",
+              "was",
+              "were",
+              "had been"
+            ],
+            "ans": 2,
+            "exp": "Imaginary condition (Second Conditional) me sabhi subjects ke saath 'were' use hota hai."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vt_qtags",
+    "title": "Question Tags",
+    "classes": [
+      {
+        "id": "qtag_c1",
+        "title": "Class 1: Rules & Exceptions of Question Tags",
+        "pdfUrl": "pdfs/verb_tense/question_tags_c1.pdf",
+        "timeMinutes": 5,
+        "questions": [
+          {
+            "q": "I am right, ___?",
+            "options": [
+              "amn't I",
+              "aren't I",
+              "isn't I",
+              "am I"
+            ],
+            "ans": 1,
+            "exp": "Positive sentence me 'I am' ka question tag hamesha 'aren't I?' banta hai."
+          }
+        ]
+      }
+    ]
+  }
+]
