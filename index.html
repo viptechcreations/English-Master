@@ -13,9 +13,9 @@
       --border: #e2e8f0;
       --text: #0f172a;
       --muted: #64748b;
-      --primary: #0f766e;
-      --primary-hover: #115e59;
-      --primary-soft: #f0fdfa;
+      --primary: #7c3aed;
+      --primary-hover: #6d28d9;
+      --primary-soft: #f5f3ff;
       --indigo: #4f46e5;
       --blue: #2563eb;
       --blue-soft: #eff6ff;
@@ -67,7 +67,7 @@
       width: 36px;
       height: 36px;
       border-radius: 10px;
-      background: linear-gradient(135deg, var(--primary), var(--blue));
+      background: linear-gradient(135deg, #7c3aed, #a855f7);
       color: #fff;
       display: flex;
       align-items: center;
@@ -136,7 +136,7 @@
       position: relative;
       border-radius: 20px;
       overflow: hidden;
-      background: linear-gradient(135deg, #ccfbf1 0%, #e0f2fe 55%, #ede9fe 100%);
+      background: linear-gradient(135deg, #f3e8ff 0%, #ede9fe 55%, #fae8ff 100%);
       border: 1px solid #cbd5e1;
       box-shadow: var(--shadow);
       margin-bottom: 24px;
@@ -172,7 +172,7 @@
       font-weight: 700;
       padding: 5px 12px;
       border-radius: 999px;
-      border: 1px solid #99f6e4;
+      border: 1px solid #ddd6fe;
       margin-bottom: 10px;
     }
 
@@ -272,7 +272,7 @@
     .section-card:hover {
       transform: translateY(-3px);
       border-color: var(--primary);
-      box-shadow: 0 10px 24px rgba(15, 118, 110, 0.12);
+      box-shadow: 0 10px 24px rgba(124, 58, 237, 0.14);
     }
 
     .sec-icon {
@@ -294,7 +294,7 @@
       width: fit-content;
       background: var(--primary-soft);
       color: var(--primary);
-      border: 1px solid #99f6e4;
+      border: 1px solid #ddd6fe;
     }
 
     /* Chapter & Class Cards (Level 2 & 3) */
@@ -318,7 +318,7 @@
       transition: 0.2s;
     }
 
-    .card:hover { border-color: #5eead4; }
+    .card:hover { border-color: #c4b5fd; }
 
     .card-info { flex: 1; min-width: 220px; }
     .card-info h3 { font-size: 1.05rem; margin-bottom: 6px; color: var(--text); }
@@ -352,7 +352,7 @@
 
     .progress-fill {
       height: 100%;
-      background: linear-gradient(90deg, var(--primary), var(--green));
+      background: linear-gradient(90deg, #7c3aed, #a855f7);
       border-radius: 999px;
       transition: width 0.3s ease;
     }
@@ -377,8 +377,8 @@
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-primary:hover { background: var(--primary-hover); }
 
-    .btn-pdf { background: var(--purple-soft); color: var(--purple); border: 1px solid #ddd6fe; }
-    .btn-pdf:hover { background: #e9d5ff; }
+    .btn-pdf { background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe; }
+    .btn-pdf:hover { background: #dbeafe; }
 
     .btn-outline { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
     .btn-outline:hover { border-color: var(--primary); color: var(--primary); }
@@ -514,11 +514,11 @@
       transition: 0.15s;
     }
 
-    .opt-btn:hover { background: var(--primary-soft); border-color: #5eead4; }
+    .opt-btn:hover { background: var(--primary-soft); border-color: #c4b5fd; }
     .opt-btn.selected {
       background: var(--primary-soft);
       border-color: var(--primary);
-      color: #134e4a;
+      color: #4c1d95;
       font-weight: 600;
     }
 
@@ -648,13 +648,13 @@
 
         <!-- Default Crisp Light SVG Illustration -->
         <svg class="hero-art" viewBox="0 0 220 170" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect x="18" y="130" width="184" height="14" rx="7" fill="#99F6E4"/>
-          <rect x="34" y="42" width="108" height="88" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="4"/>
-          <rect x="48" y="58" width="54" height="7" rx="3.5" fill="#0F766E"/>
+          <rect x="18" y="130" width="184" height="14" rx="7" fill="#DDD6FE"/>
+          <rect x="34" y="42" width="108" height="88" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="4"/>
+          <rect x="48" y="58" width="54" height="7" rx="3.5" fill="#7C3AED"/>
           <rect x="48" y="74" width="80" height="5" rx="2.5" fill="#CBD5E1"/>
           <rect x="48" y="86" width="72" height="5" rx="2.5" fill="#CBD5E1"/>
           <rect x="48" y="98" width="60" height="5" rx="2.5" fill="#CBD5E1"/>
-          <circle cx="158" cy="86" r="30" fill="#0F766E"/>
+          <circle cx="158" cy="86" r="30" fill="#7C3AED"/>
           <path d="M145 86L154 95L172 76" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
 
@@ -669,7 +669,7 @@
 
       <div class="sections-grid">
         <div class="section-card" onclick="openSection('parts_of_speech')">
-          <div class="sec-icon" style="background:#ccfbf1;">🧩</div>
+          <div class="sec-icon" style="background:#f3e8ff;">🧩</div>
           <div>
             <h3>Parts of Speech</h3>
             <p style="font-size:0.84rem; color:var(--muted); margin-top:4px;">Noun, Pronoun, Adjective, Adverb, Preposition, Conjunction & Articles</p>
