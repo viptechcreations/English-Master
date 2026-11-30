@@ -1,0 +1,77 @@
+[
+  {
+    "id": "vn_voice",
+    "title": "Active & Passive Voice",
+    "classes": [
+      {
+        "id": "voice_c1",
+        "title": "Class 1: Tense Conversions & Imperative Sentences",
+        "pdfUrl": "pdfs/voice_narration/voice_c1.pdf",
+        "timeMinutes": 5,
+        "questions": [
+          {
+            "q": "Change to Passive: Who wrote this book?",
+            "options": [
+              "By whom was this book written?",
+              "By whom this book was written?",
+              "Who was written this book?",
+              "By whom is this book written?"
+            ],
+            "ans": 0,
+            "exp": "Past Indefinite me 'Who' ko 'By whom' me badalkar auxiliary verb 'was' subject se pehle lagate hain."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vn_narration",
+    "title": "Direct & Indirect Narration",
+    "classes": [
+      {
+        "id": "narr_c1",
+        "title": "Class 1: Assertive, Interrogative & Universal Truths",
+        "pdfUrl": "pdfs/voice_narration/narration_c1.pdf",
+        "timeMinutes": 5,
+        "questions": [
+          {
+            "q": "He said, 'The earth revolves around the sun.'",
+            "options": [
+              "He said that the earth revolved around the sun.",
+              "He said that the earth revolves around the sun.",
+              "He told that the earth revolves around the sun.",
+              "He said that the earth is revolving around the sun."
+            ],
+            "ans": 1,
+            "exp": "Universal truth ka tense Indirect Speech me kabhi change nahi hota."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vn_mixed",
+    "title": "Mixed Error Spotting & Improvement",
+    "classes": [
+      {
+        "id": "mixed_c1",
+        "title": "Class 1: SSC PYQ Mixed Grammar Practice",
+        "pdfUrl": "pdfs/voice_narration/mixed_c1.pdf",
+        "timeMinutes": 5,
+        "questions": [
+          {
+            "q": "No sooner did the bell ring ___ the students ran out.",
+            "options": [
+              "when",
+              "then",
+              "than",
+              "that"
+            ],
+            "ans": 2,
+            "exp": "'No sooner' ka fixed pair hamesha 'than' hota hai."
+          }
+        ]
+      }
+    ]
+  }
+]
