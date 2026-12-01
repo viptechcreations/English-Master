@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English Master | Grammar PDFs & Chapter-Wise Mocks</title>
+  <!-- PDF.js for Inline Rendering (No Forced Downloads) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <style>
+    :root {
+      --bg: #08080a;
+      --surface: #121216;
+      --surface-elevated: #18181f;
+      --border: rgba(212, 175, 55, 0.45);
+      --border-strong: #d4af37;
+      --text: #f8fafc;
+      --muted: #a1a1aa;
+      --primary: #d4af37;
+      --primary-hover: #eab308;
+      --primary-soft: rgba(212, 175, 55, 0.14);
+      --gold-light: #fde68a;
+      --gold-grad: linear-gradient(135deg, #b8860b 0%, #d4af37 50%, #f5d061 100%);
+      --indigo: #a78bfa;
+      --blue: #60a5fa;
+      --blue-soft: rgba(96, 165, 250, 0.14);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.16);
+      --red: #ef4444;
+      --red-soft: rgba(239, 68, 68, 0.16);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.16);
+      --purple: #c084fc;
+      --purple-soft: rgba(192, 132, 252, 0.16);
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.65), 0 0 12px rgba(212, 175, 55, 0.08);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+
+    body {
+      background: radial-gradient(circle at top center, #181510 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 40px;
+    }
+
+    /* Top Navbar */
+    .navbar {
+      background: rgba(12, 12, 15, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      padding: 10px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.5);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--gold-grad);
+      color: #09090b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.15rem;
+      box-shadow: 0 0 12px rgba(212, 175, 55, 0.4);
+    }
+
+    .brand h1 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      line-height: 1.1;
+      letter-spacing: 0.3px;
+    }
+
+    .brand span {
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .marking-toggle {
+      display: inline-flex;
+      background: #09090b;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .mt-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 9px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .mt-btn.active {
+      background: var(--gold-grad);
+      color: #09090b;
+      box-shadow: 0 0 10px rgba(212, 175, 55, 0.35);
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 18px 16px;
+    }
+
+    .hidden { display: none !important; }
+
+    /* Hero Banner */
+    .hero-banner {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #17140d 0%, #0e0e12 55%, #1c160b 100%);
+      border: 1.5px solid var(--border-strong);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.75), 0 0 22px rgba(212, 175, 55, 0.15);
+      margin-bottom: 24px;
+      min-height: 195px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px;
+      gap: 20px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero-overlay {
+      position: relative;
+      z-index: 2;
+      max-width: 560px;
+    }
+
+    .hero-banner.has-custom-img::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(8,8,10,0.92) 0%, rgba(8,8,10,0.72) 55%, rgba(8,8,10,0.25) 100%);
+      z-index: 1;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.15);
+      color: var(--gold-light);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      margin-bottom: 10px;
+    }
+
+    .hero-banner h2 {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .hero-banner p {
+      color: #d4d4d8;
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+
+    .hero-art {
+      position: relative;
+      z-index: 2;
+      width: 190px;
+      flex-shrink: 0;
+    }
+
+    .hero-banner.has-custom-img .hero-art { display: none; }
+
+    .banner-btn {
+      position: absolute;
+      right: 14px;
+      bottom: 12px;
+      z-index: 3;
+      background: rgba(18, 18, 22, 0.9);
+      color: var(--gold-light);
+      border: 1px solid var(--border-strong);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+    .banner-btn:hover { background: var(--primary-soft); color: #fff; }
+
+    /* Section Header & Breadcrumbs */
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+
+    .breadcrumb button {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--gold-light);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .breadcrumb button:hover { border-color: var(--border-strong); background: var(--primary-soft); }
+
+    /* Grammar Sections Grid (Level 1) */
+    .sections-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .section-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .section-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.8), 0 0 18px rgba(212, 175, 55, 0.28);
+    }
+
+    .section-card h3 {
+      color: var(--gold-light);
+    }
+
+    .sec-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      background: rgba(212, 175, 55, 0.12) !important;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.55rem;
+    }
+
+    .sec-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      width: fit-content;
+      background: var(--primary-soft);
+      color: var(--gold-light);
+      border: 1px solid var(--border);
+    }
+
+    /* Chapter & Class Cards (Level 2 & 3) */
+    .list-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      border-color: var(--border-strong);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.75), 0 0 14px rgba(212, 175, 55, 0.22);
+    }
+
+    .card-info { flex: 1; min-width: 220px; }
+    .card-info h3 { font-size: 1.05rem; margin-bottom: 6px; color: #ffffff; }
+
+    .meta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.82rem;
+      color: var(--muted);
+      align-items: center;
+    }
+
+    .pill {
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .pill-green { background: var(--green-soft); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.4); }
+    .pill-blue { background: var(--primary-soft); color: var(--gold-light); border: 1px solid var(--border); }
+
+    .progress-wrap {
+      margin-top: 10px;
+      background: #27272a;
+      height: 7px;
+      border-radius: 999px;
+      overflow: hidden;
+      max-width: 280px;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--gold-grad);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    /* Buttons */
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .btn {
+      border: none;
+      padding: 9px 15px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.86rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: 0.18s;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: var(--gold-grad);
+      color: #09090b;
+      box-shadow: 0 2px 12px rgba(212, 175, 55, 0.3);
+    }
+    .btn-primary:hover { filter: brightness(1.1); }
+
+    .btn-pdf {
+      background: rgba(212, 175, 55, 0.1);
+      color: var(--gold-light);
+      border: 1px solid var(--border-strong);
+    }
+    .btn-pdf:hover { background: rgba(212, 175, 55, 0.22); }
+
+    .btn-outline {
+      background: var(--surface-elevated);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover { border-color: var(--border-strong); color: var(--gold-light); }
+
+    .btn-green { background: #16a34a; color: #fff; }
+    .btn-green:hover { filter: brightness(1.08); }
+
+    .btn-amber {
+      background: var(--amber-soft);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.5);
+    }
+
+    /* Inline PDF.js Modal */
+    .pdf-modal {
+      position: fixed;
+      inset: 0;
+      background: #0c0c0f;
+      z-index: 200;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pdf-topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border-strong);
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.6);
+    }
+
+    .pdf-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pdf-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .pdf-page-canvas {
+      background: #fff;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      max-width: 100%;
+      height: auto !important;
+    }
+
+    .pdf-iframe {
+      width: 100%;
+      max-width: 960px;
+      height: calc(100vh - 90px);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    /* Mock Test Layout */
+    .quiz-layout {
+      display: grid;
+      grid-template-columns: 1fr 270px;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 820px) {
+      .quiz-layout { grid-template-columns: 1fr; }
+      .hero-banner { flex-direction: column; text-align: left; align-items: flex-start; }
+      .hero-art { display: none; }
+    }
+
+    .quiz-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .quiz-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .timer-pill {
+      background: var(--primary-soft);
+      color: var(--gold-light);
+      border: 1px solid var(--border-strong);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.95rem;
+    }
+
+    .q-text {
+      font-size: 1.08rem;
+      font-weight: 600;
+      line-height: 1.55;
+      margin-bottom: 18px;
+      color: #ffffff;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .opt-btn {
+      text-align: left;
+      padding: 13px 16px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(212, 175, 55, 0.3);
+      background: var(--surface-elevated);
+      color: var(--text);
+      font-size: 0.96rem;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .opt-btn:hover { background: var(--primary-soft); border-color: var(--border-strong); }
+    .opt-btn.selected {
+      background: rgba(212, 175, 55, 0.22);
+      border-color: var(--border-strong);
+      color: var(--gold-light);
+      font-weight: 600;
+      box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+    }
+
+    .quiz-footer {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Question Palette */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin: 14px 0;
+    }
+
+    .pal-btn {
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      font-weight: 700;
+      font-size: 0.84rem;
+      cursor: pointer;
+      background: #1c1c22;
+      color: #d4d4d8;
+    }
+
+    .pal-btn.current { outline: 2.5px solid var(--border-strong); outline-offset: 1px; }
+    .pal-btn.answered { background: var(--green); color: #fff; border-color: var(--green); }
+    .pal-btn.not-answered { background: var(--red); color: #fff; border-color: var(--red); }
+    .pal-btn.review { background: #9333ea; color: #fff; border-color: #9333ea; }
+
+    .legend {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .legend span { display: flex; align-items: center; gap: 6px; }
+    .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+    /* Result View */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 12px;
+      margin: 18px 0;
+    }
+
+    .stat-box {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      text-align: center;
+    }
+
+    .stat-box h3 { font-size: 1.5rem; margin-bottom: 4px; }
+    .stat-box p { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+
+    .review-card {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 12px;
+    }
+
+    .exp-box {
+      margin-top: 8px;
+      background: var(--primary-soft);
+      border-left: 3px solid var(--border-strong);
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      color: #f4f4f5;
+    }
+
+    .status-box {
+      background: var(--surface);
+      border: 1.5px dashed var(--border-strong);
+      border-radius: var(--radius);
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAVBAR -->
+  <nav class="navbar">
+    <div class="brand" onclick="goHome()">
+      <div class="brand-icon">E</div>
+      <div>
+        <h1>English Master</h1>
+        <span>Complete Grammar PDFs + Mocks</span>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="marking-toggle" title="Select SSC Exam Marking Scheme">
+        <button id="modeChsl" class="mt-btn active" onclick="setMarkingMode('chsl')">CHSL/Steno (+2 / -0.5)</button>
+        <button id="modeMts" class="mt-btn" onclick="setMarkingMode('mts')">MTS (+3 / -1)</button>
+      </div>
+      <button class="btn btn-outline" style="padding:7px 12px; font-size:0.82rem;" onclick="goHome()">🏠 Home</button>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <!-- LEVEL 1: HOME VIEW (BANNER + 3 GRAMMAR SECTIONS) -->
+    <div id="homeView">
+      <div id="heroBanner" class="hero-banner">
+        <div class="hero-overlay">
+          <span class="hero-badge">📘 SSC ENGLISH GRAMMAR EDITION</span>
+          <h2>Grammar Rules Revise Karo, Turant Mock Lagao!</h2>
+          <p>Parts of Speech, Tense, Voice aur Narration — har chapter ke class notes bina download kiye padhein aur CHSL, Steno ya MTS pattern par practice karein.</p>
+        </div>
+
+        <!-- Default Crisp Light SVG Illustration -->
+        <svg class="hero-art" viewBox="0 0 220 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="18" y="130" width="184" height="14" rx="7" fill="#D4AF37"/>
+          <rect x="34" y="42" width="108" height="88" rx="10" fill="#18181F" stroke="#D4AF37" stroke-width="4"/>
+          <rect x="48" y="58" width="54" height="7" rx="3.5" fill="#D4AF37"/>
+          <rect x="48" y="74" width="80" height="5" rx="2.5" fill="#52525B"/>
+          <rect x="48" y="86" width="72" height="5" rx="2.5" fill="#52525B"/>
+          <rect x="48" y="98" width="60" height="5" rx="2.5" fill="#52525B"/>
+          <circle cx="158" cy="86" r="30" fill="#D4AF37"/>
+          <path d="M145 86L154 95L172 76" stroke="#09090B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+
+        <input type="file" id="bannerInput" accept="image/*" class="hidden" onchange="handleBannerUpload(event)" />
+        <button class="banner-btn" onclick="document.getElementById('bannerInput').click()">📷 Change Banner</button>
+      </div>
+
+      <div class="section-title">
+        <span>📂 Grammar Sections</span>
+        <span id="activeMarkingText" style="font-size:0.82rem; color:var(--primary); font-weight:600;">Active Marking: +2 / -0.5</span>
+      </div>
+
+      <div class="sections-grid">
+        <div class="section-card" onclick="openSection('parts_of_speech')">
+          <div class="sec-icon" style="background:#f3e8ff;">🧩</div>
+          <div>
+            <h3>Parts of Speech</h3>
+            <p style="font-size:0.84rem; color:var(--muted); margin-top:4px;">Noun, Pronoun, Adjective, Adverb, Preposition, Conjunction & Articles</p>
+          </div>
+          <span class="sec-badge">7 Chapters</span>
+        </div>
+
+        <div class="section-card" onclick="openSection('verb_tense')">
+          <div class="sec-icon" style="background:#dbeafe;">⏱️</div>
+          <div>
+            <h3>Verb & Tense Core</h3>
+            <p style="font-size:0.84rem; color:var(--muted); margin-top:4px;">Tense, Subject-Verb Agreement, Verbs & Modals, Conditionals, Question Tags</p>
+          </div>
+          <span class="sec-badge">5 Chapters</span>
+        </div>
+
+        <div class="section-card" onclick="openSection('voice_narration')">
+          <div class="sec-icon" style="background:#f3e8ff;">🎯</div>
+          <div>
+            <h3>Voice, Narration & Practice</h3>
+            <p style="font-size:0.84rem; color:var(--muted); margin-top:4px;">Active-Passive Voice, Direct-Indirect Narration & Mixed Error Spotting</p>
+          </div>
+          <span class="sec-badge">3 Chapters</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- LEVEL 2: CHAPTERS VIEW -->
+    <div id="chaptersView" class="hidden">
+      <div class="breadcrumb">
+        <button onclick="goHome()">⬅ Sections</button>
+        <span>/</span>
+        <strong id="sectionHeading" style="color:var(--text);">Section</strong>
+      </div>
+      <div id="chaptersList" class="list-grid"></div>
+    </div>
+
+    <!-- LEVEL 3: CLASSES VIEW -->
+    <div id="classesView" class="hidden">
+      <div class="breadcrumb">
+        <button onclick="goHome()">Home</button>
+        <span>/</span>
+        <button id="backToChaptersBtn" onclick="showChaptersView()">Section</button>
+        <span>/</span>
+        <strong id="chapterHeading" style="color:var(--text);">Chapter</strong>
+      </div>
+      <div id="classesList" class="list-grid"></div>
+    </div>
+
+    <!-- MOCK TEST VIEW -->
+    <div id="quizView" class="hidden">
+      <div class="quiz-layout">
+        <div class="quiz-card">
+          <div class="quiz-header">
+            <div>
+              <strong id="quizTitle" style="font-size:1.05rem;">Class Mock</strong>
+              <div id="qCounter" style="font-size:0.82rem; color:var(--muted); margin-top:2px;">Question 1 of 10</div>
+            </div>
+            <div class="timer-pill" id="timerDisplay">⏱ 10:00</div>
+          </div>
+
+          <div class="q-text" id="questionText"></div>
+          <div class="options-list" id="optionsBox"></div>
+
+          <div class="quiz-footer">
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="btn btn-outline" onclick="clearResponse()">Clear</button>
+              <button class="btn btn-amber" onclick="markForReviewAndNext()">🔖 Mark & Next</button>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="btn btn-outline" id="prevBtn" onclick="navigateQuestion(-1)">⬅ Prev</button>
+              <button class="btn btn-primary" id="nextBtn" onclick="navigateQuestion(1)">Save & Next ➡</button>
+              <button class="btn btn-green" onclick="confirmSubmit()">✅ Submit</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Question Palette -->
+        <div class="quiz-card">
+          <strong style="font-size:0.95rem;">Question Palette</strong>
+          <div id="paletteGrid" class="palette-grid"></div>
+          <div class="legend">
+            <span><i class="dot" style="background:var(--green)"></i> Answered</span>
+            <span><i class="dot" style="background:var(--red)"></i> Not Answered</span>
+            <span><i class="dot" style="background:var(--purple)"></i> Marked</span>
+            <span><i class="dot" style="background:#cbd5e1"></i> Not Visited</span>
+          </div>
+          <button class="btn btn-outline" style="width:100%; justify-content:center; margin-top:16px;" onclick="exitQuiz()">✖ Exit Test</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESULT VIEW -->
+    <div id="resultView" class="quiz-card hidden">
+      <h2 id="resTitle" style="margin-bottom:4px;">Mock Result</h2>
+      <p id="resRule" style="font-size:0.84rem; color:var(--muted);"></p>
+
+      <div class="stats-grid">
+        <div class="stat-box"><h3 id="resScore" style="color:var(--primary)">0</h3><p>Total Score</p></div>
+        <div class="stat-box"><h3 id="resAcc" style="color:var(--indigo)">0%</h3><p>Accuracy</p></div>
+        <div class="stat-box"><h3 id="resCorrect" style="color:var(--green)">0</h3><p>Correct</p></div>
+        <div class="stat-box"><h3 id="resWrong" style="color:var(--red)">0</h3><p>Wrong</p></div>
+        <div class="stat-box"><h3 id="resSkip" style="color:var(--amber)">0</h3><p>Skipped</p></div>
+      </div>
+
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:20px;">
+        <button class="btn btn-primary" onclick="backToClasses()">⬅ Back to Classes</button>
+        <button class="btn btn-pdf" onclick="retakeCurrentMock()">🔄 Retake Mock</button>
+      </div>
+
+      <h3 style="margin-bottom:8px;">Detailed Solutions</h3>
+      <div id="reviewContainer"></div>
+    </div>
+
+  </div>
+
+  <!-- INLINE PDF.JS MODAL (ZERO DOWNLOADS) -->
+  <div id="pdfModal" class="pdf-modal hidden">
+    <div class="pdf-topbar">
+      <div>
+        <strong id="pdfModalTitle" style="font-size:0.98rem;">Class Notes PDF</strong>
+        <span id="pdfPageInfo" style="font-size:0.8rem; color:var(--muted); margin-left:8px;"></span>
+      </div>
+      <div class="pdf-controls">
+        <button class="btn btn-outline" style="padding:6px 10px;" onclick="changeZoom(-0.2)">−</button>
+        <span id="zoomLabel" style="font-size:0.82rem; font-weight:700; min-width:44px; text-align:center;">100%</span>
+        <button class="btn btn-outline" style="padding:6px 10px;" onclick="changeZoom(0.2)">+</button>
+        <button id="pdfStartMockBtn" class="btn btn-primary" style="padding:6px 12px;" onclick="startMockFromPdf()">🚀 Start Mock</button>
+        <button class="btn btn-outline" style="padding:6px 12px;" onclick="closePdfModal()">✖ Close</button>
+      </div>
+    </div>
+    <div id="pdfBody" class="pdf-body"></div>
+  </div>
+
+  <script>
+    if (window.pdfjsLib) {
+      pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    }
+
+    const SECTION_META = {
+      parts_of_speech: { name: 'Parts of Speech' },
+      verb_tense: { name: 'Verb & Tense Core' },
+      voice_narration: { name: 'Voice, Narration & Practice' }
+    };
+
+    const MARKING_SCHEMES = {
+      chsl: { label: 'SSC CHSL / Steno (+2 / -0.5)', pos: 2, neg: 0.5 },
+      mts: { label: 'SSC MTS (+3 / -1)', pos: 3, neg: 1 }
+    };
+
+    let markingMode = localStorage.getItem('eng_master_marking') || 'chsl';
+    let currentSection = null;
+    let sectionChapters = [];
+    let activeChapter = null;
+    let activeClass = null;
+
+    let qIndex = 0;
+    let userAnswers = [];
+    let visited = [];
+    let marked = [];
+    let timerId = null;
+    let timeLeft = 0;
+
+    let currentPdfDoc = null;
+    let currentPdfScale = 1.25;
+    let pdfRenderToken = 0;
+
+    function setMarkingMode(mode) {
+      markingMode = mode;
+      localStorage.setItem('eng_master_marking', mode);
+      document.getElementById('modeChsl').classList.toggle('active', mode === 'chsl');
+      document.getElementById('modeMts').classList.toggle('active', mode === 'mts');
+      const m = MARKING_SCHEMES[mode];
+      document.getElementById('activeMarkingText').innerText = `Active Marking: +${m.pos} / -${m.neg}`;
+      if (!document.getElementById('classesView').classList.contains('hidden')) {
+        renderClasses();
+      }
+    }
+
+    (function initApp() {
+      setMarkingMode(markingMode);
+      const saved = localStorage.getItem('eng_master_banner');
+      if (saved) applyBanner(saved);
+    })();
+
+    function handleBannerUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          localStorage.setItem('eng_master_banner', e.target.result);
+        } catch (err) {
+          alert('Image ka size bada hai, isliye ye sirf is session ke liye lagegi.');
+        }
+        applyBanner(e.target.result);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function applyBanner(dataUrl) {
+      const el = document.getElementById('heroBanner');
+      el.style.backgroundImage = `url('${dataUrl}')`;
+      el.classList.add('has-custom-img');
+    }
+
+    function hideAllViews() {
+      ['homeView', 'chaptersView', 'classesView', 'quizView', 'resultView'].forEach(id => {
+        document.getElementById(id).classList.add('hidden');
+      });
+    }
+
+    function goHome() {
+      clearInterval(timerId);
+      hideAllViews();
+      document.getElementById('homeView').classList.remove('hidden');
+    }
+
+    async function openSection(sectionKey) {
+      currentSection = sectionKey;
+      hideAllViews();
+      document.getElementById('chaptersView').classList.remove('hidden');
+      document.getElementById('sectionHeading').innerText = SECTION_META[sectionKey].name;
+      const list = document.getElementById('chaptersList');
+      list.innerHTML = `<div class="status-box">Loading ${SECTION_META[sectionKey].name} chapters...</div>`;
+
+      try {
+        const res = await fetch(`data/${sectionKey}.json?v=${Date.now()}`);
+        if (!res.ok) throw new Error('JSON not found');
+        sectionChapters = await res.json();
+        renderChapters();
+      } catch (err) {
+        list.innerHTML = `
+          <div class="status-box">
+            <strong>⚠️ data/${sectionKey}.json load nahi ho paayi!</strong><br>
+            Agar aap PC par test kar rahe hain to VS Code me <b>Live Server</b> se kholein, ya poora folder <b>GitHub / Vercel / Cloudflare Pages</b> par upload karein.
+          </div>`;
+      }
+    }
+
+    function showChaptersView() {
+      hideAllViews();
+      document.getElementById('chaptersView').classList.remove('hidden');
+      renderChapters();
+    }
+
+    function renderChapters() {
+      const list = document.getElementById('chaptersList');
+      if (!sectionChapters.length) {
+        list.innerHTML = `<div class="status-box">Is section me abhi koi chapter add nahi hai.</div>`;
+        return;
+      }
+
+      list.innerHTML = sectionChapters.map((ch, idx) => {
+        const classes = ch.classes || [];
+        let completedCount = 0;
+        classes.forEach(cls => {
+          if (localStorage.getItem(`eng_best_${markingMode}_${cls.id}`) !== null) completedCount++;
+        });
+        const pct = classes.length ? Math.round((completedCount / classes.length) * 100) : 0;
+
+        return `
+          <div class="card">
+            <div class="card-info">
+              <h3>${idx + 1}. ${ch.title}</h3>
+              <div class="meta">
+                <span>📂 ${classes.length} Classes</span>
+                <span>✅ ${completedCount}/${classes.length} Mocks Done</span>
+              </div>
+              <div class="progress-wrap"><div class="progress-fill" style="width:${pct}%"></div></div>
+            </div>
+            <div class="actions">
+              <button class="btn btn-primary" onclick="openChapter(${idx})">Open Chapter ➡</button>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function openChapter(chapterIdx) {
+      activeChapter = sectionChapters[chapterIdx];
+      hideAllViews();
+      document.getElementById('classesView').classList.remove('hidden');
+      document.getElementById('backToChaptersBtn').innerText = SECTION_META[currentSection].name;
+      document.getElementById('chapterHeading').innerText = activeChapter.title;
+      renderClasses();
+    }
+
+    function backToClasses() {
+      hideAllViews();
+      document.getElementById('classesView').classList.remove('hidden');
+      renderClasses();
+    }
+
+    function renderClasses() {
+      const list = document.getElementById('classesList');
+      const classes = activeChapter.classes || [];
+      const scheme = MARKING_SCHEMES[markingMode];
+
+      if (!classes.length) {
+        list.innerHTML = `<div class="status-box">Is chapter me abhi koi class add nahi hai.</div>`;
+        return;
+      }
+
+      list.innerHTML = classes.map((cls, idx) => {
+        const qCount = (cls.questions || []).length;
+        const maxMarks = qCount * scheme.pos;
+        const best = localStorage.getItem(`eng_best_${markingMode}_${cls.id}`);
+        const pdfRead = localStorage.getItem(`eng_pdf_${cls.id}`) === '1';
+
+        return `
+          <div class="card">
+            <div class="card-info">
+              <h3>${cls.title}</h3>
+              <div class="meta">
+                <span>📝 ${qCount} Questions</span>
+                <span>⏱ ${cls.timeMinutes || 10} Min</span>
+                ${pdfRead ? `<span class="pill pill-blue">📄 PDF Read</span>` : ''}
+                ${best !== null ? `<span class="pill pill-green">🏆 Best: ${best}/${maxMarks}</span>` : ''}
+              </div>
+            </div>
+            <div class="actions">
+              ${cls.pdfUrl ? `<button class="btn btn-pdf" onclick="openClassPdf(${idx})">📄 Read PDF</button>` : ''}
+              <button class="btn btn-primary" onclick="startClassMock(${idx})">🚀 Start Mock</button>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    async function openClassPdf(classIdx) {
+      activeClass = activeChapter.classes[classIdx];
+      localStorage.setItem(`eng_pdf_${activeClass.id}`, '1');
+      renderClasses();
+
+      document.getElementById('pdfModalTitle').innerText = `📄 ${activeClass.title}`;
+      document.getElementById('pdfPageInfo').innerText = 'Loading PDF...';
+      document.getElementById('pdfStartMockBtn').classList.toggle('hidden', !(activeClass.questions && activeClass.questions.length));
+      document.getElementById('pdfModal').classList.remove('hidden');
+
+      const pdfBody = document.getElementById('pdfBody');
+      pdfBody.innerHTML = `<div class="status-box" style="max-width:500px; margin-top:40px;">PDF load ho rahi hai...</div>`;
+
+      const url = activeClass.pdfUrl;
+
+      if (url.includes('drive.google.com/file/d/')) {
+        const match = url.match(/\/d\/([a-zA-Z0-9_-]+)/);
+        const previewUrl = match ? `https://drive.google.com/file/d/${match[1]}/preview` : url;
+        document.getElementById('pdfPageInfo').innerText = 'Google Drive Preview';
+        pdfBody.innerHTML = `<iframe class="pdf-iframe" src="${previewUrl}"></iframe>`;
+        return;
+      }
+
+      try {
+        currentPdfScale = window.innerWidth < 600 ? 1.0 : 1.3;
+        updateZoomLabel();
+        const loadingTask = pdfjsLib.getDocument(url);
+        currentPdfDoc = await loadingTask.promise;
+        document.getElementById('pdfPageInfo').innerText = `${currentPdfDoc.numPages} Pages`;
+        await renderAllPdfPages();
+      } catch (err) {
+        document.getElementById('pdfPageInfo').innerText = 'Not Found';
+        pdfBody.innerHTML = `
+          <div class="status-box" style="max-width:520px; margin-top:30px;">
+            <strong>⚠️ PDF file nahi mili: <code>${url}</code></strong><br><br>
+            Ensure karein ki ye PDF file aapke <b>pdfs/</b> folder me isi exact lowercase naam se rakhi hui hai.
+          </div>`;
+      }
+    }
+
+    async function renderAllPdfPages() {
+      if (!currentPdfDoc) return;
+      const myToken = ++pdfRenderToken;
+      const pdfBody = document.getElementById('pdfBody');
+      pdfBody.innerHTML = '';
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      for (let pageNum = 1; pageNum <= currentPdfDoc.numPages; pageNum++) {
+        if (myToken !== pdfRenderToken) return;
+        const page = await currentPdfDoc.getPage(pageNum);
+        const viewport = page.getViewport({ scale: currentPdfScale });
+
+        const canvas = document.createElement('canvas');
+        canvas.className = 'pdf-page-canvas';
+        const ctx = canvas.getContext('2d');
+
+        canvas.width = Math.floor(viewport.width * dpr);
+        canvas.height = Math.floor(viewport.height * dpr);
+        canvas.style.width = `${Math.floor(viewport.width)}px`;
+
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        pdfBody.appendChild(canvas);
+
+        await page.render({ canvasContext: ctx, viewport }).promise;
+      }
+    }
+
+    function changeZoom(delta) {
+      if (!currentPdfDoc) return;
+      currentPdfScale = Math.min(2.4, Math.max(0.6, +(currentPdfScale + delta).toFixed(2)));
+      updateZoomLabel();
+      renderAllPdfPages();
+    }
+
+    function updateZoomLabel() {
+      document.getElementById('zoomLabel').innerText = `${Math.round(currentPdfScale * 100)}%`;
+    }
+
+    function closePdfModal() {
+      pdfRenderToken++;
+      currentPdfDoc = null;
+      document.getElementById('pdfModal').classList.add('hidden');
+      document.getElementById('pdfBody').innerHTML = '';
+    }
+
+    function startMockFromPdf() {
+      const idx = activeChapter.classes.indexOf(activeClass);
+      closePdfModal();
+      startClassMock(idx);
+    }
+
+    function startClassMock(classIdx) {
+      activeClass = activeChapter.classes[classIdx];
+      const qs = activeClass.questions || [];
+      if (!qs.length) {
+        alert('Is class me abhi mock questions add nahi kiye gaye hain.');
+        return;
+      }
+
+      qIndex = 0;
+      userAnswers = new Array(qs.length).fill(null);
+      visited = new Array(qs.length).fill(false);
+      marked = new Array(qs.length).fill(false);
+      visited[0] = true;
+      timeLeft = (activeClass.timeMinutes || 10) * 60;
+
+      hideAllViews();
+      document.getElementById('quizView').classList.remove('hidden');
+      document.getElementById('quizTitle').innerText = `${activeChapter.title} — ${activeClass.title}`;
+
+      startTimer();
+      renderQuestion();
+      renderPalette();
+    }
+
+    function startTimer() {
+      clearInterval(timerId);
+      updateTimerUI();
+      timerId = setInterval(() => {
+        timeLeft--;
+        updateTimerUI();
+        if (timeLeft <= 0) {
+          clearInterval(timerId);
+          submitQuiz();
+        }
+      }, 1000);
+    }
+
+    function updateTimerUI() {
+      const m = String(Math.floor(timeLeft / 60)).padStart(2, '0');
+      const s = String(timeLeft % 60).padStart(2, '0');
+      document.getElementById('timerDisplay').innerText = `⏱ ${m}:${s}`;
+    }
+
+    function renderQuestion() {
+      const qs = activeClass.questions;
+      const q = qs[qIndex];
+      visited[qIndex] = true;
+
+      document.getElementById('qCounter').innerText = `Question ${qIndex + 1} of ${qs.length}`;
+      document.getElementById('questionText').innerText = `Q${qIndex + 1}. ${q.q}`;
+
+      const optBox = document.getElementById('optionsBox');
+      optBox.innerHTML = q.options.map((opt, idx) => {
+        const sel = userAnswers[qIndex] === idx ? 'selected' : '';
+        return `<button class="opt-btn ${sel}" onclick="selectOption(${idx})">
+          <b>${String.fromCharCode(65 + idx)}.</b> ${opt}
+        </button>`;
+      }).join('');
+
+      document.getElementById('prevBtn').disabled = qIndex === 0;
+      document.getElementById('nextBtn').innerText = (qIndex === qs.length - 1) ? 'Save' : 'Save & Next ➡';
+      renderPalette();
+    }
+
+    function selectOption(optIdx) {
+      userAnswers[qIndex] = optIdx;
+      marked[qIndex] = false;
+      renderQuestion();
+    }
+
+    function clearResponse() {
+      userAnswers[qIndex] = null;
+      marked[qIndex] = false;
+      renderQuestion();
+    }
+
+    function markForReviewAndNext() {
+      marked[qIndex] = true;
+      if (qIndex < activeClass.questions.length - 1) qIndex++;
+      renderQuestion();
+    }
+
+    function navigateQuestion(step) {
+      const next = qIndex + step;
+      if (next >= 0 && next < activeClass.questions.length) {
+        qIndex = next;
+        renderQuestion();
+      }
+    }
+
+    function jumpToQuestion(idx) {
+      qIndex = idx;
+      renderQuestion();
+    }
+
+    function renderPalette() {
+      const grid = document.getElementById('paletteGrid');
+      grid.innerHTML = activeClass.questions.map((_, idx) => {
+        let cls = 'pal-btn';
+        if (marked[idx]) cls += ' review';
+        else if (userAnswers[idx] !== null) cls += ' answered';
+        else if (visited[idx]) cls += ' not-answered';
+        if (idx === qIndex) cls += ' current';
+        return `<button class="${cls}" onclick="jumpToQuestion(${idx})">${idx + 1}</button>`;
+      }).join('');
+    }
+
+    function confirmSubmit() {
+      if (confirm('Kya aap apna grammar mock submit karna chahte hain?')) submitQuiz();
+    }
+
+    function exitQuiz() {
+      if (confirm('Test beech me chhodna hai?')) {
+        clearInterval(timerId);
+        backToClasses();
+      }
+    }
+
+    function submitQuiz() {
+      clearInterval(timerId);
+      const scheme = MARKING_SCHEMES[markingMode];
+      let correct = 0, wrong = 0, skip = 0;
+
+      const reviewHTML = activeClass.questions.map((q, idx) => {
+        const uAns = userAnswers[idx];
+        let badge = '';
+        if (uAns === null) {
+          skip++;
+          badge = `<span style="color:var(--amber); font-weight:700;">⚪ Skipped</span>`;
+        } else if (uAns === q.ans) {
+          correct++;
+          badge = `<span style="color:var(--green); font-weight:700;">✅ Correct (+${scheme.pos})</span>`;
+        } else {
+          wrong++;
+          badge = `<span style="color:var(--red); font-weight:700;">❌ Wrong (-${scheme.neg})</span>`;
+        }
+
+        return `
+          <div class="review-card">
+            <div style="display:flex; justify-content:space-between; gap:10px; margin-bottom:6px;">
+              <strong>Q${idx + 1}. ${q.q}</strong>
+              <span style="white-space:nowrap; font-size:0.84rem;">${badge}</span>
+            </div>
+            <div style="font-size:0.88rem; color:var(--muted);">
+              Your Answer: <b>${uAns !== null ? q.options[uAns] : 'None'}</b> |
+              Correct Answer: <b style="color:var(--green)">${q.options[q.ans]}</b>
+            </div>
+            ${q.exp ? `<div class="exp-box">💡 ${q.exp}</div>` : ''}
+          </div>`;
+      }).join('');
+
+      const score = Number(((correct * scheme.pos) - (wrong * scheme.neg)).toFixed(2));
+      const attempted = correct + wrong;
+      const accuracy = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+      const storageKey = `eng_best_${markingMode}_${activeClass.id}`;
+      const prevBest = localStorage.getItem(storageKey);
+      if (prevBest === null || score > Number(prevBest)) {
+        localStorage.setItem(storageKey, score);
+      }
+
+      hideAllViews();
+      document.getElementById('resultView').classList.remove('hidden');
+      document.getElementById('resTitle').innerText = `📊 ${activeClass.title} — Result`;
+      document.getElementById('resRule').innerText = `Marking Scheme: ${scheme.label}`;
+
+      document.getElementById('resScore').innerText = score;
+      document.getElementById('resAcc').innerText = `${accuracy}%`;
+      document.getElementById('resCorrect').innerText = correct;
+      document.getElementById('resWrong').innerText = wrong;
+      document.getElementById('resSkip').innerText = skip;
+      document.getElementById('reviewContainer').innerHTML = reviewHTML;
+    }
+
+    function retakeCurrentMock() {
+      const idx = activeChapter.classes.indexOf(activeClass);
+      startClassMock(idx);
+    }
+  </script>
+</body>
+</html>
