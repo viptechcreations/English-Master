@@ -1,0 +1,67 @@
+[
+  {
+    "id": "vt_tense",
+    "title": "Tense (काल)",
+    "classes": [
+      {
+        "id": "tense_c1",
+        "title": "Class 1: Present, Past & Future Golden Rules",
+        "pdfUrl": "pdfs/verb_tense/tense_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/verb_tense/tense_c1.json"
+      }
+    ]
+  },
+  {
+    "id": "vt_sva",
+    "title": "Subject-Verb Agreement",
+    "classes": [
+      {
+        "id": "sva_c1",
+        "title": "Class 1: Neither-Nor, Either-Or & Collective Nouns",
+        "pdfUrl": "pdfs/verb_tense/sva_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/verb_tense/sva_c1.json"
+      }
+    ]
+  },
+  {
+    "id": "vt_verbs",
+    "title": "Verbs (Finite, Non-Finite & Modals)",
+    "classes": [
+      {
+        "id": "verbs_c1",
+        "title": "Class 1: Gerund, Infinitive & Participle",
+        "pdfUrl": "pdfs/verb_tense/verbs_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/verb_tense/verbs_c1.json"
+      }
+    ]
+  },
+  {
+    "id": "vt_conditionals",
+    "title": "Conditional Sentences",
+    "classes": [
+      {
+        "id": "cond_c1",
+        "title": "Class 1: Zero, First, Second & Third Conditionals",
+        "pdfUrl": "pdfs/verb_tense/conditionals_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/verb_tense/cond_c1.json"
+      }
+    ]
+  },
+  {
+    "id": "vt_qtags",
+    "title": "Question Tags",
+    "classes": [
+      {
+        "id": "qtag_c1",
+        "title": "Class 1: Rules & Exceptions of Question Tags",
+        "pdfUrl": "pdfs/verb_tense/question_tags_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/verb_tense/qtag_c1.json"
+      }
+    ]
+  }
+]
