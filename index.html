@@ -861,6 +861,7 @@
     let sectionChapters = [];
     let activeChapter = null;
     let activeClass = null;
+    let activeQuestions = [];
 
     let qIndex = 0;
     let userAnswers = [];
@@ -1010,9 +1011,15 @@
       }
 
       list.innerHTML = classes.map((cls, idx) => {
-        const qCount = (cls.questions || []).length;
-        const maxMarks = qCount * scheme.pos;
+        const hasInline = Array.isArray(cls.questions) && cls.questions.length > 0;
+        const hasMock = !!(cls.mockUrl || hasInline);
+        const qLabel = cls.qCount
+          ? `📝 ${cls.qCount} Questions`
+          : (hasInline ? `📝 ${cls.questions.length} Questions` : (cls.mockUrl ? `📝 Mock Test` : `📝 No Mock`));
         const best = localStorage.getItem(`eng_best_${markingMode}_${cls.id}`);
+        const savedMax = localStorage.getItem(`eng_max_${markingMode}_${cls.id}`);
+        const fallbackMax = (cls.qCount || (hasInline ? cls.questions.length : 0)) * scheme.pos;
+        const maxDisplay = savedMax || (fallbackMax ? fallbackMax : '');
         const pdfRead = localStorage.getItem(`eng_pdf_${cls.id}`) === '1';
 
         return `
@@ -1020,15 +1027,15 @@
             <div class="card-info">
               <h3>${cls.title}</h3>
               <div class="meta">
-                <span>📝 ${qCount} Questions</span>
+                <span>${qLabel}</span>
                 <span>⏱ ${cls.timeMinutes || 10} Min</span>
                 ${pdfRead ? `<span class="pill pill-blue">📄 PDF Read</span>` : ''}
-                ${best !== null ? `<span class="pill pill-green">🏆 Best: ${best}/${maxMarks}</span>` : ''}
+                ${best !== null ? `<span class="pill pill-green">🏆 Best: ${best}${maxDisplay ? '/' + maxDisplay : ''}</span>` : ''}
               </div>
             </div>
             <div class="actions">
               ${cls.pdfUrl ? `<button class="btn btn-pdf" onclick="openClassPdf(${idx})">📄 Read PDF</button>` : ''}
-              <button class="btn btn-primary" onclick="startClassMock(${idx})">🚀 Start Mock</button>
+              ${hasMock ? `<button class="btn btn-primary" onclick="startClassMock(${idx})">🚀 Start Mock</button>` : ''}
             </div>
           </div>`;
       }).join('');
@@ -1041,7 +1048,8 @@
 
       document.getElementById('pdfModalTitle').innerText = `📄 ${activeClass.title}`;
       document.getElementById('pdfPageInfo').innerText = 'Loading PDF...';
-      document.getElementById('pdfStartMockBtn').classList.toggle('hidden', !(activeClass.questions && activeClass.questions.length));
+      const hasMockForPdf = !!(activeClass.mockUrl || (activeClass.questions && activeClass.questions.length));
+      document.getElementById('pdfStartMockBtn').classList.toggle('hidden', !hasMockForPdf);
       document.getElementById('pdfModal').classList.remove('hidden');
 
       const pdfBody = document.getElementById('pdfBody');
@@ -1126,20 +1134,40 @@
       startClassMock(idx);
     }
 
-    function startClassMock(classIdx) {
+    async function startClassMock(classIdx) {
       activeClass = activeChapter.classes[classIdx];
-      const qs = activeClass.questions || [];
+      let qs = activeClass.questions || [];
+      let customTime = null;
+
+      if (activeClass.mockUrl) {
+        try {
+          const res = await fetch(`${activeClass.mockUrl}?v=${Date.now()}`);
+          if (!res.ok) throw new Error('Mock file not found');
+          const data = await res.json();
+          if (Array.isArray(data)) {
+            qs = data;
+          } else {
+            qs = data.questions || [];
+            if (data.timeMinutes) customTime = data.timeMinutes;
+          }
+        } catch (err) {
+          alert(`⚠️ Mock file nahi mili: ${activeClass.mockUrl}\n\nEnsure karein ki ye JSON file aapke mocks/ folder me isi exact lowercase naam se upload hai.`);
+          return;
+        }
+      }
+
       if (!qs.length) {
         alert('Is class me abhi mock questions add nahi kiye gaye hain.');
         return;
       }
 
+      activeQuestions = qs;
       qIndex = 0;
-      userAnswers = new Array(qs.length).fill(null);
-      visited = new Array(qs.length).fill(false);
-      marked = new Array(qs.length).fill(false);
+      userAnswers = new Array(activeQuestions.length).fill(null);
+      visited = new Array(activeQuestions.length).fill(false);
+      marked = new Array(activeQuestions.length).fill(false);
       visited[0] = true;
-      timeLeft = (activeClass.timeMinutes || 10) * 60;
+      timeLeft = (customTime || activeClass.timeMinutes || 10) * 60;
 
       hideAllViews();
       document.getElementById('quizView').classList.remove('hidden');
@@ -1170,7 +1198,7 @@
     }
 
     function renderQuestion() {
-      const qs = activeClass.questions;
+      const qs = activeQuestions;
       const q = qs[qIndex];
       visited[qIndex] = true;
 
@@ -1204,13 +1232,13 @@
 
     function markForReviewAndNext() {
       marked[qIndex] = true;
-      if (qIndex < activeClass.questions.length - 1) qIndex++;
+      if (qIndex < activeQuestions.length - 1) qIndex++;
       renderQuestion();
     }
 
     function navigateQuestion(step) {
       const next = qIndex + step;
-      if (next >= 0 && next < activeClass.questions.length) {
+      if (next >= 0 && next < activeQuestions.length) {
         qIndex = next;
         renderQuestion();
       }
@@ -1223,7 +1251,7 @@
 
     function renderPalette() {
       const grid = document.getElementById('paletteGrid');
-      grid.innerHTML = activeClass.questions.map((_, idx) => {
+      grid.innerHTML = activeQuestions.map((_, idx) => {
         let cls = 'pal-btn';
         if (marked[idx]) cls += ' review';
         else if (userAnswers[idx] !== null) cls += ' answered';
@@ -1249,7 +1277,7 @@
       const scheme = MARKING_SCHEMES[markingMode];
       let correct = 0, wrong = 0, skip = 0;
 
-      const reviewHTML = activeClass.questions.map((q, idx) => {
+      const reviewHTML = activeQuestions.map((q, idx) => {
         const uAns = userAnswers[idx];
         let badge = '';
         if (uAns === null) {
@@ -1281,10 +1309,13 @@
       const attempted = correct + wrong;
       const accuracy = attempted ? Math.round((correct / attempted) * 100) : 0;
 
+      const maxMarks = Number((activeQuestions.length * scheme.pos).toFixed(2));
       const storageKey = `eng_best_${markingMode}_${activeClass.id}`;
+      const maxKey = `eng_max_${markingMode}_${activeClass.id}`;
       const prevBest = localStorage.getItem(storageKey);
       if (prevBest === null || score > Number(prevBest)) {
         localStorage.setItem(storageKey, score);
+        localStorage.setItem(maxKey, maxMarks);
       }
 
       hideAllViews();
