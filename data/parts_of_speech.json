@@ -1,5 +1,35 @@
 [
   {
+    "id": "pos_basics",
+    "title": "Basics of English Grammar (Parts of Speech)",
+    "classes": [
+      {
+        "id": "basics_c1",
+        "title": "Class 1: Letter, Word & 8 Parts of Speech (Demo 01)",
+        "pdfUrl": "pdfs/parts_of_speech/basics_c1.pdf",
+        "mockUrl": "mocks/parts_of_speech/basics_c1.json",
+        "qCount": 6,
+        "timeMinutes": 5
+      },
+      {
+        "id": "basics_c2",
+        "title": "Class 2: Verb Types, Phrase vs Clause",
+        "pdfUrl": "pdfs/parts_of_speech/basics_c2.pdf",
+        "mockUrl": "mocks/parts_of_speech/basics_c2.json",
+        "qCount": 14,
+        "timeMinutes": 10
+      },
+      {
+        "id": "basics_c3",
+        "title": "Class 3: Complete 50 Practice Questions",
+        "pdfUrl": "pdfs/parts_of_speech/basics_c3.pdf",
+        "mockUrl": "mocks/parts_of_speech/basics_c3.json",
+        "qCount": 50,
+        "timeMinutes": 25
+      }
+    ]
+  },
+  {
     "id": "pos_noun",
     "title": "Noun (संज्ञा)",
     "classes": [
