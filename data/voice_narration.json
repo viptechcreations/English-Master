@@ -1,0 +1,41 @@
+[
+  {
+    "id": "vn_voice",
+    "title": "Active & Passive Voice",
+    "classes": [
+      {
+        "id": "voice_c1",
+        "title": "Class 1: Tense Conversions & Imperative Sentences",
+        "pdfUrl": "pdfs/voice_narration/voice_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/voice_narration/voice_c1.json"
+      }
+    ]
+  },
+  {
+    "id": "vn_narration",
+    "title": "Direct & Indirect Narration",
+    "classes": [
+      {
+        "id": "narr_c1",
+        "title": "Class 1: Assertive, Interrogative & Universal Truths",
+        "pdfUrl": "pdfs/voice_narration/narration_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/voice_narration/narr_c1.json"
+      }
+    ]
+  },
+  {
+    "id": "vn_mixed",
+    "title": "Mixed Error Spotting & Improvement",
+    "classes": [
+      {
+        "id": "mixed_c1",
+        "title": "Class 1: SSC PYQ Mixed Grammar Practice",
+        "pdfUrl": "pdfs/voice_narration/mixed_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/voice_narration/mixed_c1.json"
+      }
+    ]
+  }
+]
