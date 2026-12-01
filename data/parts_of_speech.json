@@ -1,0 +1,93 @@
+[
+  {
+    "id": "pos_noun",
+    "title": "Noun (संज्ञा)",
+    "classes": [
+      {
+        "id": "noun_c1",
+        "title": "Class 1: Basic Concepts & Uncountable Nouns",
+        "pdfUrl": "pdfs/parts_of_speech/noun_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/parts_of_speech/noun_c1.json"
+      }
+    ]
+  },
+  {
+    "id": "pos_pronoun",
+    "title": "Pronoun (सर्वनाम)",
+    "classes": [
+      {
+        "id": "pronoun_c1",
+        "title": "Class 1: Personal, Reflexive & 231 Rule",
+        "pdfUrl": "pdfs/parts_of_speech/pronoun_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/parts_of_speech/pronoun_c1.json"
+      }
+    ]
+  },
+  {
+    "id": "pos_adjective",
+    "title": "Adjective (विशेषण)",
+    "classes": [
+      {
+        "id": "adj_c1",
+        "title": "Class 1: Degrees of Comparison & Latin Adjectives",
+        "pdfUrl": "pdfs/parts_of_speech/adjective_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/parts_of_speech/adj_c1.json"
+      }
+    ]
+  },
+  {
+    "id": "pos_adverb",
+    "title": "Adverb (क्रिया विशेषण)",
+    "classes": [
+      {
+        "id": "adv_c1",
+        "title": "Class 1: Inversion & Hardly/Scarcely Rules",
+        "pdfUrl": "pdfs/parts_of_speech/adverb_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/parts_of_speech/adv_c1.json"
+      }
+    ]
+  },
+  {
+    "id": "pos_preposition",
+    "title": "Preposition (संबंधबोधक)",
+    "classes": [
+      {
+        "id": "prep_c1",
+        "title": "Class 1: Fixed Prepositions & Time/Place",
+        "pdfUrl": "pdfs/parts_of_speech/preposition_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/parts_of_speech/prep_c1.json"
+      }
+    ]
+  },
+  {
+    "id": "pos_conjunction",
+    "title": "Conjunction (समुच्चयबोधक)",
+    "classes": [
+      {
+        "id": "conj_c1",
+        "title": "Class 1: Correlative Conjunction Pairs",
+        "pdfUrl": "pdfs/parts_of_speech/conjunction_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/parts_of_speech/conj_c1.json"
+      }
+    ]
+  },
+  {
+    "id": "pos_articles",
+    "title": "Articles (A, An, The)",
+    "classes": [
+      {
+        "id": "art_c1",
+        "title": "Class 1: Indefinite, Definite & Zero Article",
+        "pdfUrl": "pdfs/parts_of_speech/articles_c1.pdf",
+        "timeMinutes": 5,
+        "mockUrl": "mocks/parts_of_speech/art_c1.json"
+      }
+    ]
+  }
+]
