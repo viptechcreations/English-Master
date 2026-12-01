@@ -1,0 +1,68 @@
+[
+  {
+    "q": "Identify the part of speech of the bracketed word: Riya handled the (situation) wisely despite immense pressure.",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Noun",
+      "Preposition"
+    ],
+    "ans": 2,
+    "exp": "'The' (article) ke baad aane wala word aur verb 'handled' ka object 'situation' ek Noun hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: His (refusal) surprised everyone.",
+    "options": [
+      "Verb",
+      "Adjective",
+      "Noun",
+      "Adverb"
+    ],
+    "ans": 2,
+    "exp": "Possessive adjective (His, Her, My, Your, Their, Our, Its) ke baad hamesha Noun aata hai. Yahan 'refusal' subject (Noun) hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The committee found the proposal (acceptable).",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Verb",
+      "Noun"
+    ],
+    "ans": 0,
+    "exp": "'Acceptable' noun 'proposal' ki quality bata raha hai (aur '-able' suffix wale words Adjective hote hain)."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The travellers took shelter in a (deserted) house.",
+    "options": [
+      "Adverb",
+      "Conjunction",
+      "Preposition",
+      "Adjective"
+    ],
+    "ans": 3,
+    "exp": "Article 'a' aur Noun 'house' ke beech me aane wala word 'deserted' house ki quality bata raha hai, isliye ye Adjective hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: (Although) the evidence was insufficient, the investigation continued.",
+    "options": [
+      "Preposition",
+      "Conjunction",
+      "Adverb",
+      "Pronoun"
+    ],
+    "ans": 1,
+    "exp": "'Although' do clauses ('the evidence was insufficient' aur 'the investigation continued') ko jod raha hai, isliye ye Conjunction hai."
+  },
+  {
+    "q": "Identify the bracketed group of words: The students waited (near the school gate) for their bus.",
+    "options": [
+      "Phrase",
+      "Clause",
+      "Both",
+      "Neither"
+    ],
+    "ans": 0,
+    "exp": "'near the school gate' me apna koi Subject + Verb nahi hai, isliye ye ek Phrase hai."
+  }
+]
