@@ -1,0 +1,552 @@
+[
+  {
+    "q": "Identify the part of speech of the bracketed word: Riya handled the (situation) wisely despite immense pressure.",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Noun",
+      "Preposition"
+    ],
+    "ans": 2,
+    "exp": "'The' (article) ke baad aane wala word aur verb 'handled' ka object 'situation' ek Noun hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: His (refusal) surprised everyone.",
+    "options": [
+      "Verb",
+      "Adjective",
+      "Noun",
+      "Adverb"
+    ],
+    "ans": 2,
+    "exp": "Possessive adjective (His, Her, My, Your, Their, Our, Its) ke baad hamesha Noun aata hai. Yahan 'refusal' subject (Noun) hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The committee found the proposal (acceptable).",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Verb",
+      "Noun"
+    ],
+    "ans": 0,
+    "exp": "'Acceptable' noun 'proposal' ki quality bata raha hai (aur '-able' suffix wale words Adjective hote hain)."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The travellers took shelter in a (deserted) house.",
+    "options": [
+      "Adverb",
+      "Conjunction",
+      "Preposition",
+      "Adjective"
+    ],
+    "ans": 3,
+    "exp": "Article 'a' aur Noun 'house' ke beech me aane wala word 'deserted' house ki quality bata raha hai, isliye ye Adjective hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: (Although) the evidence was insufficient, the investigation continued.",
+    "options": [
+      "Preposition",
+      "Conjunction",
+      "Adverb",
+      "Pronoun"
+    ],
+    "ans": 1,
+    "exp": "'Although' do clauses ('the evidence was insufficient' aur 'the investigation continued') ko jod raha hai, isliye ye Conjunction hai."
+  },
+  {
+    "q": "Identify the bracketed group of words: The students waited (near the school gate) for their bus.",
+    "options": [
+      "Phrase",
+      "Clause",
+      "Both",
+      "Neither"
+    ],
+    "ans": 0,
+    "exp": "'near the school gate' me apna koi Subject + Verb nahi hai, isliye ye ek Phrase hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: I have not seen him (since) Monday.",
+    "options": [
+      "Conjunction",
+      "Preposition",
+      "Adverb",
+      "Adjective"
+    ],
+    "ans": 1,
+    "exp": "'Since' ke baad Noun ('Monday') aaya hai (Since + Noun/Pronoun = Preposition)."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: She left the village five years ago and has not returned (since).",
+    "options": [
+      "Adverb",
+      "Preposition",
+      "Conjunction",
+      "Pronoun"
+    ],
+    "ans": 0,
+    "exp": "'Since' yahan akele aaya hai (iske baad koi Noun ya Clause nahi hai) aur verb 'returned' ko qualify kar raha hai, isliye ye Adverb hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: Rohan has not eaten anything (since) Baby went to Kanpur.",
+    "options": [
+      "Adverb",
+      "Preposition",
+      "Conjunction",
+      "Adjective"
+    ],
+    "ans": 2,
+    "exp": "'Since' yahan do clauses ko jod raha hai (Clause 1 + since + Clause 2), isliye ye Conjunction hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The train arrived (late) because of dense fog.",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Noun",
+      "Preposition"
+    ],
+    "ans": 1,
+    "exp": "'Late' verb ('arrived') ko qualify kar raha hai (kab aayi? late), isliye ye Adverb hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: We boarded the (fast) train to Delhi.",
+    "options": [
+      "Adverb",
+      "Verb",
+      "Adjective",
+      "Noun"
+    ],
+    "ans": 2,
+    "exp": "'Fast' noun ('train') ke pehle aakar uski quality bata raha hai (Fast + Noun = Adjective)."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: Angad can run (fast) despite his age.",
+    "options": [
+      "Adjective",
+      "Noun",
+      "Adverb",
+      "Preposition"
+    ],
+    "ans": 2,
+    "exp": "'Fast' yahan verb ('run') ko qualify kar raha hai (Verb + Fast = Adverb)."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: Pratiksha looked (around) but could not find her bag.",
+    "options": [
+      "Adverb",
+      "Preposition",
+      "Conjunction",
+      "Adjective"
+    ],
+    "ans": 0,
+    "exp": "'Around' ke baad koi Noun/Pronoun object nahi hai aur ye verb 'looked' ko qualify kar raha hai, isliye ye Adverb hai."
+  },
+  {
+    "q": "Identify the bracketed group of words: We stayed at home (because it was raining).",
+    "options": [
+      "Phrase",
+      "Clause",
+      "Both",
+      "Neither"
+    ],
+    "ans": 1,
+    "exp": "'because it was raining' me Subject ('it') aur Verb ('was raining') hai, isliye ye Clause hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The players practised (hard) to win the final match.",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Noun",
+      "Verb"
+    ],
+    "ans": 1,
+    "exp": "'Hard' yahan verb ('practised') ko qualify kar raha hai, isliye ye Adverb hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The surface was too (hard).",
+    "options": [
+      "Adverb",
+      "Noun",
+      "Adjective",
+      "Preposition"
+    ],
+    "ans": 2,
+    "exp": "'Hard' yahan noun ('surface') ki quality bata raha hai (aur 'too' Adverb ise modify kar raha hai), isliye ye Adjective hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The injured soldier (was) conscious.",
+    "options": [
+      "Adjective",
+      "Main verb",
+      "Auxiliary verb",
+      "Preposition"
+    ],
+    "ans": 1,
+    "exp": "Sentence me 'was' akela verb hai (iske saath koi aur main verb nahi hai), isliye ye Main Verb (Linking verb) hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: Neither candidate (could) answer the final question.",
+    "options": [
+      "Auxiliary verb",
+      "Adverb",
+      "Preposition",
+      "Verb"
+    ],
+    "ans": 0,
+    "exp": "'Could' ek Modal / Auxiliary verb hai jo main verb ('answer') ki help kar raha hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: (Alas!) The great warrior is no more.",
+    "options": [
+      "Conjunction",
+      "Adverb",
+      "Interjection",
+      "Adjective"
+    ],
+    "ans": 2,
+    "exp": "'Alas!' dukh (sudden feeling of sorrow) express karta hai, isliye ye Interjection hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The officer responded to the complaint (immediately).",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Verb",
+      "Adverb"
+    ],
+    "ans": 3,
+    "exp": "'Immediately' verb ('responded') ko qualify kar raha hai, isliye ye Adverb hai."
+  },
+  {
+    "q": "Identify the bracketed group of words: The man (wearing a black coat) is my uncle.",
+    "options": [
+      "Clause",
+      "Phrase",
+      "Both",
+      "Neither"
+    ],
+    "ans": 1,
+    "exp": "'wearing a black coat' me finite Subject + Verb nahi hai, isliye ye ek Phrase (Adjective Phrase) hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: Sheela arrived (after) the meeting had ended.",
+    "options": [
+      "Conjunction",
+      "Preposition",
+      "Adverb",
+      "Adjective"
+    ],
+    "ans": 0,
+    "exp": "'After' yahan do clauses ('Sheela arrived' aur 'the meeting had ended') ko jod raha hai, isliye ye Conjunction hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The road runs (along) the river.",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Preposition",
+      "Conjunction"
+    ],
+    "ans": 2,
+    "exp": "'Along' ke baad Noun ('the river') object ke roop me aaya hai, isliye ye Preposition hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The (then) Prime Minister addressed the nation.",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Noun",
+      "Conjunction"
+    ],
+    "ans": 0,
+    "exp": "'Then' yahan Noun ('Prime Minister') ke pehle aakar use qualify kar raha hai ('us samay ke PM'), isliye ye Adjective hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: We have (enough) water for the entire journey.",
+    "options": [
+      "Adverb",
+      "Determiner",
+      "Conjunction",
+      "Pronoun"
+    ],
+    "ans": 1,
+    "exp": "'Enough' yahan Noun ('water') ke pehle aakar quantity bata raha hai (Enough + Noun = Determiner / Adjective)."
+  },
+  {
+    "q": "Identify the bracketed group of words: The boy (who won the race) is my friend.",
+    "options": [
+      "Phrase",
+      "Neither",
+      "Clause",
+      "Both"
+    ],
+    "ans": 2,
+    "exp": "'who won the race' me Subject ('who') aur Verb ('won') hai, isliye ye ek Clause (Adjective Clause) hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: (Some) are born to rule.",
+    "options": [
+      "Determiner",
+      "Adjective",
+      "Pronoun",
+      "Conjunction"
+    ],
+    "ans": 2,
+    "exp": "'Some' yahan bina kisi Noun ke akele subject bankar verb ('are') ke saath aaya hai, isliye ye Pronoun hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: (Some) candidates have already submitted the applications.",
+    "options": [
+      "Pronoun",
+      "Determiner",
+      "Adverb",
+      "Noun"
+    ],
+    "ans": 1,
+    "exp": "'Some' yahan Noun ('candidates') ke pehle aaya hai, isliye ye Determiner (Adjective) hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: Pankaj performed (well).",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Noun",
+      "Pronoun"
+    ],
+    "ans": 0,
+    "exp": "'Well' verb ('performed') ko qualify kar raha hai, isliye ye Adverb hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: (That) book belongs to my brother.",
+    "options": [
+      "Pronoun",
+      "Determiner",
+      "Conjunction",
+      "Adverb"
+    ],
+    "ans": 1,
+    "exp": "'That' yahan Noun ('book') ke pehle aakar uski taraf ishara kar raha hai, isliye ye Determiner (Demonstrative Adjective) hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The doctor advised him to take a (walk) every evening.",
+    "options": [
+      "Verb",
+      "Adjective",
+      "Noun",
+      "Adverb"
+    ],
+    "ans": 2,
+    "exp": "Article ('a') ke baad hamesha Noun aata hai, isliye yahan 'walk' ek Noun hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: We should (walk) along the road.",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 1,
+    "exp": "Helping verb ('should') ke baad 'walk' Main Verb ke roop me use hua hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: (Hurrah!) We have finally achieved our target.",
+    "options": [
+      "Adverb",
+      "Conjunction",
+      "Interjection",
+      "Pronoun"
+    ],
+    "ans": 2,
+    "exp": "'Hurrah!' khushi (sudden joy) express karta hai, isliye ye Interjection hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: They often suffer during an (economic) crisis.",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Verb",
+      "Noun"
+    ],
+    "ans": 1,
+    "exp": "'Economic' noun ('crisis') ke pehle aakar use qualify kar raha hai, isliye ye Adjective hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The athletes ran (around) the stadium before sunrise.",
+    "options": [
+      "Conjunction",
+      "Adverb",
+      "Preposition",
+      "Noun"
+    ],
+    "ans": 2,
+    "exp": "'Around' ke baad Noun ('the stadium') uska object hai, isliye ye Preposition hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: Sachin is a man of remarkable (intelligence).",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Noun",
+      "Pronoun"
+    ],
+    "ans": 2,
+    "exp": "Adjective ('remarkable') ke baad aur Preposition ('of') ke object ke roop me 'intelligence' ('-ence' suffix) ek Noun hai."
+  },
+  {
+    "q": "Identify the bracketed group of words: I will call you (when I reach home).",
+    "options": [
+      "Phrase",
+      "Clause",
+      "Both",
+      "Neither"
+    ],
+    "ans": 1,
+    "exp": "'when I reach home' me Subject ('I') aur Verb ('reach') dono hain, isliye ye ek Clause hai."
+  },
+  {
+    "q": "Identify the bracketed group of words: The family rented a beautiful cottage (near the river).",
+    "options": [
+      "Clause",
+      "Both",
+      "Phrase",
+      "None"
+    ],
+    "ans": 2,
+    "exp": "'near the river' me koi Subject + Verb nahi hai, isliye ye ek Phrase hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: Nikita was intelligent (enough) to understand the hidden meaning.",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Pronoun",
+      "Preposition"
+    ],
+    "ans": 1,
+    "exp": "'Enough' yahan Adjective ('intelligent') ke baad aakar use qualify kar raha hai, isliye ye Adverb hai (Adj + Enough = Adverb)."
+  },
+  {
+    "q": "Identify the bracketed group of words: Shyam completed the work (with great difficulty).",
+    "options": [
+      "Phrase",
+      "Clause",
+      "None of these",
+      "Both"
+    ],
+    "ans": 0,
+    "exp": "'with great difficulty' bina Subject + Verb wala group of words hai, isliye ye Phrase hai."
+  },
+  {
+    "q": "Identify the bracketed group of words: I know (that she is honest).",
+    "options": [
+      "Phrase",
+      "Clause",
+      "None",
+      "Both"
+    ],
+    "ans": 1,
+    "exp": "'that she is honest' me Subject ('she') aur Verb ('is') hai, isliye ye ek Clause hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: Sanjeev sir explained the lesson (clearly).",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Noun",
+      "Pronoun"
+    ],
+    "ans": 1,
+    "exp": "'Clearly' verb ('explained') ko qualify kar raha hai (kaise explain kiya? clearly), isliye ye Adverb hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The children crossed the (wooden) bridge carefully.",
+    "options": [
+      "Verb",
+      "Adjective",
+      "Adverb",
+      "Noun"
+    ],
+    "ans": 1,
+    "exp": "'Wooden' noun ('bridge') ki visheshta bata raha hai, isliye ye Adjective hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: (Bravo!) You performed very well on stage.",
+    "options": [
+      "Interjection",
+      "Noun",
+      "Verb",
+      "Adjective"
+    ],
+    "ans": 0,
+    "exp": "'Bravo!' sudden feeling/praise express kar raha hai, isliye ye Interjection hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The chef prepared a (delicious) meal for the guests.",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "ans": 1,
+    "exp": "'Delicious' noun ('meal') ki quality bata raha hai, isliye ye Adjective hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The little boy ran (quickly) towards his mother.",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Pronoun",
+      "Noun"
+    ],
+    "ans": 1,
+    "exp": "'Quickly' verb ('ran') ko qualify kar raha hai (Adverb of manner)."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The books are kept (inside) the cupboard.",
+    "options": [
+      "Adverb",
+      "Conjunction",
+      "Preposition",
+      "Verb"
+    ],
+    "ans": 2,
+    "exp": "'Inside' ke baad uska object ('the cupboard' - Noun) aaya hai, isliye ye Preposition hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The police found the missing (wallet) near the station.",
+    "options": [
+      "Verb",
+      "Adjective",
+      "Noun",
+      "Preposition"
+    ],
+    "ans": 2,
+    "exp": "'Wallet' ek vastu ka naam hai aur 'missing' (Adjective) ise qualify kar raha hai, isliye ye Noun hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: The gardener (watered) the plants in the morning.",
+    "options": [
+      "Adverb",
+      "Verb",
+      "Noun",
+      "Pronoun"
+    ],
+    "ans": 1,
+    "exp": "'Watered' yahan action (paani dena) dikha raha hai, isliye ye Verb hai."
+  },
+  {
+    "q": "Identify the part of speech of the bracketed word: You can stay here (if) you finish your work.",
+    "options": [
+      "Conjunction",
+      "Preposition",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 0,
+    "exp": "'If' do clauses ('You can stay here' aur 'you finish your work') ko jod raha hai, isliye ye Conjunction hai."
+  }
+]
